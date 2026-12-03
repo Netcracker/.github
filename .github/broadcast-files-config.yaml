@@ -27,7 +27,7 @@ common_workflows:
   destination: .github/workflows
   repos_to_ignore: >
     KubeMarine, k8s-conformance, gatekeeper-library,
-    cassandra-exporter, pg_hint_plan
+    cassandra-exporter, pg_hint_plan, postgresql
   bot_branch_name: broadcast-workflows
   commit_message: 'chore: update of common workflows'
 ossf_workflow:
