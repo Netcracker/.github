@@ -241,7 +241,7 @@ cla_workflow_infra:
   destination: .github/workflows
   bot_branch_name: broadcast-cla-workflow
   commit_message: |
-    chore(ci): Add CLA workflow to repos with qubership-infra topic 
+    chore(ci): Add CLA workflow to repos with qubership-infra topic
     Related issue: https://github.com/Netcracker/qubership-workflow-hub/issues/873
 license_workflow_infra:
   patterns_to_include: >
