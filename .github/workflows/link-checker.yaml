@@ -5,6 +5,10 @@ on:
   push: null
   repository_dispatch: null
   workflow_dispatch: null
+  pull_request:
+    types:
+      - opened
+      - synchronize
 permissions:
   contents: read
 jobs:
