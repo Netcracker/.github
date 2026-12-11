@@ -169,13 +169,13 @@ Netcracker engineers build and open-source **Qubership** — a family of product
         <li><a href="https://github.com/Netcracker/qubership-build-info-go">qubership-build-info-go</a> — build-info generator</li>
       </ul>
       <details>
-        <summary><b>All 20 repositories</b></summary>
+        <summary><b>All 19 repositories</b></summary>
         <p><b>CI/CD</b><br>
         <a href="https://github.com/Netcracker/qubership-workflow-hub">qubership-workflow-hub</a> · <a href="https://github.com/Netcracker/platform-ci-toolkit">platform-ci-toolkit</a> · <a href="https://github.com/Netcracker/qubership-test-pipelines">qubership-test-pipelines</a> · <a href="https://github.com/Netcracker/release-drafter">release-drafter</a> · <a href="https://github.com/Netcracker/chart-releaser-action">chart-releaser-action</a></p>
         <p><b>Pipelines</b><br>
         <a href="https://github.com/Netcracker/qubership-pipelines-declarative-executor">qubership-pipelines-declarative-executor</a> · <a href="https://github.com/Netcracker/qubership-pipelines-common-python-library">qubership-pipelines-common-python-library</a> · <a href="https://github.com/Netcracker/qubership-pipelines-cli-command-samples">qubership-pipelines-cli-command-samples</a> · <a href="https://github.com/Netcracker/qubership-pipelines-modules-ops">qubership-pipelines-modules-ops</a> · <a href="https://github.com/Netcracker/qubership-pde-operator">qubership-pde-operator</a></p>
         <p><b>Delivery tooling</b><br>
-        <a href="https://github.com/Netcracker/qubership-git-system-follower">qubership-git-system-follower</a> · <a href="https://github.com/Netcracker/qubership-build-info-go">qubership-build-info-go</a> · <a href="https://github.com/Netcracker/qubership-app-manifest">qubership-app-manifest</a> · <a href="https://github.com/Netcracker/qubership-terraform-hub">qubership-terraform-hub</a> · <a href="https://github.com/Netcracker/qubership-colly">qubership-colly</a> · <a href="https://github.com/Netcracker/qubership-hub-test">qubership-hub-test</a></p>
+        <a href="https://github.com/Netcracker/qubership-git-system-follower">qubership-git-system-follower</a> · <a href="https://github.com/Netcracker/qubership-build-info-go">qubership-build-info-go</a> · <a href="https://github.com/Netcracker/qubership-app-manifest">qubership-app-manifest</a> · <a href="https://github.com/Netcracker/qubership-terraform-hub">qubership-terraform-hub</a> · <a href="https://github.com/Netcracker/qubership-colly">qubership-colly</a></p>
         <p><b>Org tooling</b><br>
         <a href="https://github.com/Netcracker/qubership-repo-template">qubership-repo-template</a> · <a href="https://github.com/Netcracker/renovate-config">renovate-config</a> · <a href="https://github.com/Netcracker/qubership-landscape-config">qubership-landscape-config</a> · <a href="https://github.com/Netcracker/qubership-landscape-config-processor">qubership-landscape-config-processor</a></p>
       </details>
@@ -206,9 +206,9 @@ Netcracker engineers build and open-source **Qubership** — a family of product
         <li><a href="https://github.com/Netcracker/qubership-testing-platform-playwright-runner">playwright</a> · <a href="https://github.com/Netcracker/qubership-testing-platform-bruno-runner">bruno</a> · <a href="https://github.com/Netcracker/qubership-testing-platform-newman-runner">newman</a> runners</li>
       </ul>
       <details>
-        <summary><b>All 32 repositories</b></summary>
+        <summary><b>All 31 repositories</b></summary>
         <p><b>Integrations Testing Framework</b> <sub><code>qubership-testing-platform-*</code></sub><br>
-        <a href="https://github.com/Netcracker/qubership-testing-platform-itf-executor">itf-executor</a> · <a href="https://github.com/Netcracker/qubership-testing-platform-itf-stubs">itf-stubs</a> · <a href="https://github.com/Netcracker/qubership-testing-platform-itf-reporting">itf-reporting</a> · <a href="https://github.com/Netcracker/qubership-testing-platform-itf-lite-backend">itf-lite-backend</a> · <a href="https://github.com/Netcracker/qubership-testing-platform-itflite-script-engine">itflite-script-engine</a> · <a href="https://github.com/Netcracker/qubership-testing-platform-itf-core-library">itf-core-library</a></p>
+        <a href="https://github.com/Netcracker/qubership-testing-platform-itf-executor">itf-executor</a> · <a href="https://github.com/Netcracker/qubership-testing-platform-itf-stubs">itf-stubs</a> · <a href="https://github.com/Netcracker/qubership-testing-platform-itf-reporting">itf-reporting</a> · <a href="https://github.com/Netcracker/qubership-testing-platform-itf-lite-backend">itf-lite-backend</a> · <a href="https://github.com/Netcracker/qubership-testing-platform-itf-core-library">itf-core-library</a></p>
         <p><b>Test data &amp; environments</b> <sub><code>qubership-testing-platform-*</code></sub><br>
         <a href="https://github.com/Netcracker/qubership-testing-platform-tdm">tdm</a> · <a href="https://github.com/Netcracker/qubership-testing-platform-tdm3">tdm3</a> · <a href="https://github.com/Netcracker/qubership-testing-platform-datasets">datasets</a> · <a href="https://github.com/Netcracker/qubership-testing-platform-environments">environments</a> · <a href="https://github.com/Netcracker/qubership-testing-platform-ram">ram</a> · <a href="https://github.com/Netcracker/qubership-testing-platform-mia">mia</a></p>
         <p><b>Runners</b> <sub><code>qubership-testing-platform-*</code></sub><br>
