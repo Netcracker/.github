@@ -37,7 +37,7 @@ jobs:
           persist-credentials: false
 
       - name: Send email
-        uses: netcracker/qubership-workflow-hub/actions/email-action@de231c95fb7c0eff4226c31084d84c1c97dbd71d # main
+        uses: netcracker/qubership-workflow-hub/actions/email-action@485348340a7a90038ee6033d4826dabd2220238b # main
         env:
           EMAIL_SMTP_HOST: ${{ vars.EMAIL_SMTP_HOST }}
           EMAIL_SMTP_PORT: ${{ vars.EMAIL_SMTP_PORT }}
