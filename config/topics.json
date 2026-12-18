@@ -3620,6 +3620,17 @@
       ]
     },
     {
+      "repositoryName": "qubership-apihub-libraries-backend",
+      "repositoryTopics": [
+        {
+          "name": "apihub"
+        },
+        {
+          "name": "qubership-apihub"
+        }
+      ]
+    },
+    {
       "repositoryName": "qubership-cluster-management",
       "repositoryTopics": [
         {
