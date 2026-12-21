@@ -49,7 +49,7 @@ jobs:
     permissions:
       contents: write
       packages: write
-    uses: Netcracker/qubership-workflow-hub/.github/workflows/re-npm-publish.yml@bea3f70f0a42c5e19af0ab3d5ea2d64b9114730c # v3.1.0
+    uses: Netcracker/qubership-workflow-hub/.github/workflows/re-npm-publish.yml@2ce06b6025299e677e945f75bd627b13e6b82e49 # v3.2.0
     with:
       version: ${{ github.event_name == 'workflow_dispatch' && inputs.version || '' }}
       scope: ${{ github.event_name == 'workflow_dispatch' && inputs.scope || '@netcracker' }}
