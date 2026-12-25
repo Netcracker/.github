@@ -106,13 +106,13 @@ jobs:
           fi
 
       - name: Get Configuration File
-        uses: netcracker/qubership-workflow-hub/actions/config-resolver@2ce06b6025299e677e945f75bd627b13e6b82e49 # v3.2.0
+        uses: netcracker/qubership-workflow-hub/actions/config-resolver@4db2f6be38c74391f8206c813febc187f2b7afeb # v3.3.0
         id: config
         with:
           file-path: "updated_config.json"
 
       - name: Create tags for images
-        uses: netcracker/qubership-workflow-hub/actions/metadata-action@2ce06b6025299e677e945f75bd627b13e6b82e49 # v3.2.0
+        uses: netcracker/qubership-workflow-hub/actions/metadata-action@4db2f6be38c74391f8206c813febc187f2b7afeb # v3.3.0
         id: meta
         with:
           default-template: "{{ref-name}}"
@@ -132,7 +132,7 @@ jobs:
         component: ${{ fromJson(needs.prepare.outputs.packages) }}
     steps:
       - name: Docker
-        uses: netcracker/qubership-workflow-hub/actions/docker-action@2ce06b6025299e677e945f75bd627b13e6b82e49 # v3.2.0
+        uses: netcracker/qubership-workflow-hub/actions/docker-action@4db2f6be38c74391f8206c813febc187f2b7afeb # v3.3.0
         with:
           ref: ${{ github.ref }}
           dry-run: ${{ github.event.inputs.dry-run || github.event_name == 'pull_request' }}
